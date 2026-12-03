@@ -408,3 +408,18 @@ html {
     justify-self: end;
     margin-left: 0;
 }
+.branch-card a,
+.card a,
+a[href*="menu"] {
+    color: #f59e0b;          /* your orange */
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: color 0.25s ease;
+}
+
+.branch-card a:hover,
+.card a:hover,
+a[href*="menu"]:hover {
+    color: #ffffff;
+}
