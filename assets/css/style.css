@@ -327,3 +327,35 @@ html {
     grid-template-columns: 1fr;
   }
 }
+.btn.primary {
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.btn.primary:hover {
+    background-color: #ffffff !important;
+    color: #111111 !important;
+}
+* {
+    box-sizing: border-box;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 40px;
+    gap: 20px;
+}
+
+.nav {
+    display: flex;
+    gap: 28px;
+}
+
+.lang {
+    display: flex;
+    gap: 8px;
+    margin-left: auto;
+    flex-shrink: 0;
+}
