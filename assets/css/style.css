@@ -359,3 +359,27 @@ html {
     margin-left: auto;
     flex-shrink: 0;
 }
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-box {
+    margin: 0 auto;
+    border-left: none; /* removes the orange vertical line */
+    padding-left: 0;
+    max-width: 800px;
+}
+
+.hero-box .desc {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
