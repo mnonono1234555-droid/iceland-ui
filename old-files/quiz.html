@@ -1,36 +1,214 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="home.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | ICELAND — Erbil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="home.css" />
 </head>
 <body>
-    <header>
-        <h2>Header</h2>
-    </header>
-<nav class="navbar">
-    </nav>
-    <main>
-<aside>
-    This is aside
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias sed blanditiis quia in repellendus est consequatur et architecto provident eveniet quod, minus neque placeat beatae possimus ipsum reprehenderit expedita nemo!</p>
-</aside>
-<section>
-    <h2>This is a section</h2>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus eos iusto sint amet quisquam odit incidunt sequi at ipsam optio quo eum hic alias, officia quas ea odio numquam quibusdam.</p>
-    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Earum laudantium qui eum autem hic vitae maiores blanditiis quas repellat aliquid. Blanditiis corporis amet hic libero non aspernatur dolor, totam harum?</p>
-</section>
-<article>
-   <h2>This is an article</h2> 
-<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum quia praesentium impedit libero dolor, fugit et? Esse aliquam voluptas quia assumenda tempore. Quam aliquid tempora, alias perferendis rem labore excepturi.</p>
-<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis atque sint maiores exercitationem accusamus neque voluptatibus quia quibusdam nobis itaque, qui minus? Nostrum, est laborum non exercitationem amet repellat quidem.</p>
-</article>
- </main>
-<h2><footer></h2>
 
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-lockup">
+        <span class="brand-title">ICELAND</span>
+        <span class="brand-sub">THE BEST MEAL AND THE ORIGINAL FLAVOUR</span>
+        <span class="brand-year">SINCE 2009</span>
+      </a>
 
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="index.html">HOME</a>
+        <a href="branches.html">BRANCHES</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="about.html" class="active">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
 
-</body>
-</html>
+      <div class="lang-switcher" aria-label="Language Switcher">
+        <a href="#" class="lang-pill active">EN</a>
+        <a href="#" class="lang-link">کوردی</a>
+        <a href="#" class="lang-link">عربي</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="about-hero">
+      <div class="container">
+        <span class="kicker">ABOUT US</span>
+        <h1>The original, since 2009. Our<br />Story</h1>
+        <p class="hero-desc">
+          Founded in Erbil in 2009, Iceland is a premier fast-food brand that redefined the local culinary scene. What began as a single location with an unwavering commitment to food quality and taste has now evolved into two flagship branches, serving thousands of loyal customers.
+        </p>
+      </div>
+    </section>
+
+    <div class="container"><hr class="section-divider" /></div>
+
+    <!-- Split Section 1: The Kitchen -->
+    <section class="split-section">
+      <div class="container split-grid">
+        <div class="media-card">
+          <img src="images/kitchen-discipline.jpg" alt="Kitchen Discipline Erbil" />
+          <span class="media-caption">KITCHEN DISCIPLINE &middot; ERBIL</span>
+        </div>
+
+        <div class="split-content">
+          <span class="kicker">THE KITCHEN</span>
+          <h2>A vibrant kitchen. Sizzling grills. A dining room that hasn’t stopped moving since 2009.</h2>
+          <p>
+            Experience the smoke, the sound of clashing steel, and the authentic flavor that has filled our spaces for over a decade.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Split Section 2: The Room -->
+    <section class="split-section">
+      <div class="container split-grid">
+        <div class="split-content">
+          <span class="kicker">THE ROOM</span>
+          <h2>Two counters. One obsession.</h2>
+          <p>
+            Our Zeraa flagship opened in 2009. Bakhtiari Roundabout followed — same recipes, same grill discipline, same energy.
+          </p>
+          <div class="btn-group">
+            <a href="branches.html" class="btn btn-light">SEE BRANCHES &rarr;</a>
+            <a href="contact.html" class="btn btn-dark">GET IN TOUCH</a>
+          </div>
+        </div>
+
+        <div class="media-card">
+          <img src="images/zeraa-bakhtiari-burger.jpg" alt="Zeraa and Bakhtiari Counters Burger" />
+          <span class="media-caption">ZERAA &amp; BAKHTIARI COUNTERS</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><hr class="section-divider" /></div>
+
+    <!-- Three Pillars Cards -->
+    <section class="pillars-section">
+      <div class="container pillars-grid">
+        <!-- Card 01 -->
+        <article class="pillar-card">
+          <div class="card-top">
+            <span class="card-num">01</span>
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </div>
+          <h3>Handmade daily</h3>
+          <p>Ground fresh, cooked to order, in-house, we do.</p>
+        </article>
+
+        <!-- Card 02 -->
+        <article class="pillar-card">
+          <div class="card-top">
+            <span class="card-num">02</span>
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/>
+              <path d="M19 3v4M17 5h4"/>
+            </svg>
+          </div>
+          <h3>Original recipes</h3>
+          <p>Every sauce and marinade was developed in our kitchen — no franchise formulas, no imports.</p>
+        </article>
+
+        <!-- Card 03 -->
+        <article class="pillar-card">
+          <div class="card-top">
+            <span class="card-num">03</span>
+            <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <circle cx="12" cy="11" r="2.5"/>
+            </svg>
+          </div>
+          <h3>Erbil at heart</h3>
+          <p>Born here, raised here, serving here. Iceland is a local brand with a national reputation.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Closing CTA Banner -->
+    <section class="closing-cta">
+      <div class="container">
+        <h2>Seventeen years have passed —<br />and we are still serving the same<br />great flavor.</h2>
+        <a href="branches.html" class="btn btn-light btn-glow">ORDER ORIGINAL BITES &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <!-- Col 1: Brand -->
+      <div class="footer-col">
+        <div class="brand-lockup footer-brand">
+          <span class="brand-title">ICELAND</span>
+          <span class="brand-sub">THE BEST MEAL AND THE ORIGINAL FLAVOUR</span>
+          <span class="brand-year">SINCE 2009</span>
+        </div>
+        <p class="footer-about">
+          The best meal and the original flavour since 2009. Two locations serving Erbil the burgers, wraps and fries that built our name.
+        </p>
+      </div>
+
+      <!-- Col 2: Locations -->
+      <div class="footer-col">
+        <h4 class="footer-heading">03 &mdash; LOCATIONS</h4>
+        <ul class="footer-locations">
+          <li>
+            <span class="loc-pin">&#9906;</span>
+            <div>
+              <strong>Iceland 1 &mdash; BAKHTIARI &middot; ERBIL</strong>
+              <span>Bakhtiari, Erbil, Kurdistan, Iraq</span>
+            </div>
+          </li>
+          <li>
+            <span class="loc-pin">&#9906;</span>
+            <div>
+              <strong>Iceland 2 &mdash; ZERAA ROUNDABOUT &middot; ERBIL</strong>
+              <span>Zeraa Roundabout, Erbil, Kurdistan, Iraq</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Explore -->
+      <div class="footer-col">
+        <h4 class="footer-heading">EXPLORE</h4>
+        <ul class="footer-links">
+          <li><a href="branches.html">BRANCHES</a></li>
+          <li><a href="gallery.html">GALLERY</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Follow -->
+      <div class="footer-col">
+        <h4 class="footer-heading">FOLLOW</h4>
+        <ul class="footer-contact">
+          <li>&#9742; +964 750 206 3333</li>
+          <li>&#9993; info@icelandrestaurant.com</li>
+        </ul>
+        <div class="social-row">
+          <a href="#" class="social-circle" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a href="#" class="social-circle" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-
