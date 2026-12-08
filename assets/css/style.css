@@ -1,7 +1,4 @@
-.home-story {
-  background-color: #1b1510 !important;
-  border: 2px solid #d4af37 !important;
-}
+
 .home-story__grid {
   display: grid !important;
   grid-template-columns: 1fr 1.25fr !important;
