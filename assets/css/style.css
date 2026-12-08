@@ -1359,3 +1359,45 @@ a[href*="menu"]:hover {
     gap: 2.5rem;
   }
 }
+.hero {
+  min-height: 100vh;
+  padding: 96px 6% 48px;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-box {
+  margin-top: 24px;
+}
+
+.hero h1 {
+  font-size: clamp(3.6rem, 6.8vw, 5.4rem);
+  line-height: 0.98;
+}
+
+.hero h2 {
+  font-size: clamp(0.9rem, 1.4vw, 1.05rem);
+  letter-spacing: 0.14em;
+}
+
+.actions {
+  margin-top: 24px;
+}
+
+.btn.primary {
+  background: #ffffff;
+  color: #070707;
+}
+
+.marquee {
+  width: 100%;
+  background: #070707;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 14px 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
